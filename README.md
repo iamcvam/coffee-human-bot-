@@ -102,8 +102,8 @@ sudo apt install python3 python3-pip python3-venv git screen -y
 
 ```bash
 # Create project directory
-mkdir -p ~/Coffee
-cd ~/Coffee
+mkdir -p ~/Coffee-HumanV
+cd ~/Coffee-HumanV
 
 # Create and activate virtual environment
 python3 -m venv venv
@@ -118,10 +118,10 @@ Either clone from git or upload your local files to the server.
 
 ```bash
 # Option 1: Clone from git
-git clone https://github.com/iamcvam/Coffee-discord-bot.git .
+git clone https://github.com/iamcvam/Coffee-human-bot.git .
 
 # Option 2: Upload local files via SFTP
-# Use FileZilla or similar to upload files to ~/Coffee
+# Use FileZilla or similar to upload files to ~/Coffee-HumanV
 ```
 
 ### Step 4: Install Dependencies
